@@ -31,8 +31,16 @@ test('QWERTY positions, Shift symbols and composition/shortcut exclusion',()=>{
  for(const flag of ['metaKey','ctrlKey','altKey','isComposing'])assert.equal(token({code:'KeyH',key:'h',[flag]:true}),null);
 });
 
-test('D/F rows, provisional replacement and fallback use the beta.5 layout',()=>{
+test('D/F rows, provisional replacement and fallback use the beta.6 layout',()=>{
  const e=create(data.rules);assert.equal(e.feed('d'),'た');assert.equal(e.feed('k'),'ち');
  e.reset();assert.equal(e.feed('f'),'な');assert.equal(e.feed('k'),'に');
  e.reset();for(const k of 'dfdnfn')e.feed(k);assert.equal(e.flush(),'たなちぇにぇ');
+});
+
+test('beta.6 keeps the yo column and moves the whole yu and ya columns',()=>{
+ assert.equal(data.layoutVersion,'2.0.0-beta.6');
+ for(const [keys,reading] of [['yuiop','っゆよやー'],['zizuzo','じょじゅじゃ'],['zuj','じゅう'],['eyep','かっかー']]){
+  const e=create(data.rules); for(const k of keys)e.feed(k);
+  assert.equal(e.flush(),reading);
+ }
 });

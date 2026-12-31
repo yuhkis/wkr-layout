@@ -36,7 +36,9 @@ Release済みの配列版（`package.py` の `RELEASED_LAYOUTS`。現在は2.0.0
 
 `check-index` で同じ検査を手動実行できます。`check-assets --file PATH` は生成したZIP・本文を検査しますが、アップロード承認にはなりません。Pagesも `authorize --operation pages` と `check-upload --operation pages --file PATH` の対象です。アプリ・サイトは固定の収録リストから作り、実データ・個人設定・監査原記録をコピーしません。検出語はログへ出しません。自動検査に加えて出所と内容を確認し、未検出を「個人情報ゼロ」の証明とは扱いません。
 
-## 練習帳0.2.0とWebデモの配布
+## 練習帳とWebデモの配布
+
+配列2.0.0-beta.6と練習帳0.6.0の公開では、仕様・練習帳のZIPとWeb版を同じcommitから生成します。
 
 QWERTY体験とWKR・IME入力を選べる練習帳を用意します。教材はv2対象です。`python3 scripts/package.py` はRelease済みの配列版の仕様ZIPを作り直しません。`python3 scripts/package-site.py` はcleanなcommitを監査し、固定の9ファイルだけをbuild/site/<commit>/publicとsite.zipに出力します。`--expect-sha256 HASH` は事前に確認したサイトZIPとの一致を必須にします。
 

@@ -107,7 +107,7 @@ def tables():
 # by what it does alone. Read off the rules, so it cannot drift from them.
 KEY_ROWS=['qwertyuiop','asdfghjkl;','zxcvbnm,./']
 FINGERS=['小指','薬指','中指','人差し指','人差し指','人差し指','人差し指','中指','薬指','小指']
-COLUMNS=[('h','あ段'),('k','い段'),('j','う段'),(';','え段'),('l','お段'),('p','ゃ'),('o','ゅ'),('i','ょ'),('n','ぇ')]
+COLUMNS=[('h','あ段'),('k','い段'),('j','う段'),(';','え段'),('l','お段'),('o','ゃ'),('u','ゅ'),('i','ょ'),('n','ぇ')]
 def cap(k):return k.upper() if k.isalpha() else k
 def row_keys():
     # Keys with a kana of their own that other rules continue from, in keyboard order.
@@ -143,12 +143,12 @@ def keymap_svg():
         if k in columns:return 'column'
         if (k,) in BY_KEYS:return 'single'
         return 'pass'
-    sub={c:n for c,n in COLUMNS};sub.update({'q':'小書き','u':'','m':'','y':'','/':'Shift で ・'})
+    sub={c:n for c,n in COLUMNS};sub.update({'q':'小書き','p':'','m':'','y':'','/':'Shift で ・'})
     # Each legend is one or two lines, so none runs past the right edge.
     legend=[('row',['左手の行キー。単打でその行のあ段（E＝か）']),
-            ('column',['右手の段キー。単打で あいうえお・や ゆ よ・いぇ','行キーの後で段を選ぶ（E K＝き、E P＝きゃ、E N＝きぇ）']),
-            ('single',['単打だけのキー（ん・っ・ー・？）','行キーの後でも行のあ段を確定してから続く（E M＝かん、E U＝かっ）']),
-            ('small',['小書きの行（Q＝ぁ、Q K＝ぃ、Q P＝ゃ、Q W＝ゎ）']),
+            ('column',['右手の段キー。単打で あいうえお・や ゆ よ・いぇ','行キーの後で段を選ぶ（E K＝き、E O＝きゃ、E N＝きぇ）']),
+            ('single',['単打だけのキー（ん・っ・ー・？）','行キーの後でも行のあ段を確定してから続く（E M＝かん、E Y＝かっ）']),
+            ('small',['小書きの行（Q＝ぁ、Q K＝ぃ、Q O＝ゃ、Q W＝ゎ）']),
             ('pass',['入力方式の句読点の設定のまま通す（、 。）'])]
     top=34;width=int(pad*2+u*10.75);first=top+pad+u*3+22
     height=first+sum(28+20*(len(t)-1) for _,t in legend)-28+pad+24
@@ -180,10 +180,10 @@ def reference():
            '## ひと目で','',
            '左手の行キーで行（子音）を、右手の段キーで段（母音）を選びます。行キー単打はあ段で、`W E R` は「わから」、`E K` は「き」です。',
            '各キーが単打で出すものを、JISキーボードの位置で示します。','']+keymap_table()+['',
-           '- `M` は ん、`U` は っ、`Y` は ー、`/` は ？、Shift+`/` は ・ です。`,` `.` は入力方式の句読点設定のまま通します。',
+           '- `M` は ん、`Y` は っ、`P` は ー、`/` は ？、Shift+`/` は ・ です。`,` `.` は入力方式の句読点設定のまま通します。',
            '- `N` は単打で いぇ、行キーの後で ぇ の段です（`E N` きぇ、`S N` しぇ、`D N` ちぇ）。',
-           '- 行キーの後に段キー（`H` `K` `J` `;` `L` `P` `O` `I` `N`）以外を打つと、行のあ段を確定してからそのキーの文字になります（`E M` かん、`E U` かっ、`E Y` かー）。',
-           '  あ段のかなの直後に段キーのかなを続けるときは `H` を明示します（かい＝`E H K`、かや＝`E H P`）。',
+           '- 行キーの後に段キー（`H` `K` `J` `;` `L` `O` `U` `I` `N`）以外を打つと、行のあ段を確定してからそのキーの文字になります（`E M` かん、`E Y` かっ、`E P` かー）。',
+           '  あ段のかなの直後に段キーのかなを続けるときは `H` を明示します（かい＝`E H K`、かや＝`E H O`）。',
            '- 記号・矢印を出す規則はありません。IMEのかな漢字変換で入力します。','',
            '## 行と段の組み合わせ','',
            '行キー（`W J` は ゔ の行で、3打鍵目で段を選ぶ）の後に段キーを打ちます。表は五十音の順です。','']+grid_table()+['',

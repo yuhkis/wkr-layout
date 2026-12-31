@@ -5,8 +5,8 @@ ek	き
 ej	く
 e；	け
 el	こ
-ep	きゃ
-eo	きゅ
+eo	きゃ
+eu	きゅ
 ei	きょ
 en	きぇ
 s{composition-separator}	さ
@@ -16,8 +16,8 @@ sk	し
 sj	す
 s；	せ
 sl	そ
-sp	しゃ
-so	しゅ
+so	しゃ
+su	しゅ
 si	しょ
 sn	しぇ
 f{composition-separator}	な
@@ -27,8 +27,8 @@ fk	に
 fj	ぬ
 f；	ね
 fl	の
-fp	にゃ
-fo	にゅ
+fo	にゃ
+fu	にゅ
 fi	にょ
 fn	にぇ
 d{composition-separator}	た
@@ -38,8 +38,8 @@ dk	ち
 dj	つ
 d；	て
 dl	と
-dp	ちゃ
-do	ちゅ
+do	ちゃ
+du	ちゅ
 di	ちょ
 dn	ちぇ
 g{composition-separator}	は
@@ -49,8 +49,8 @@ gk	ひ
 gj	ふ
 g；	へ
 gl	ほ
-gp	ひゃ
-go	ひゅ
+go	ひゃ
+gu	ひゅ
 gi	ひょ
 gn	ひぇ
 v{composition-separator}	ま
@@ -60,8 +60,8 @@ vk	み
 vj	む
 v；	め
 vl	も
-vp	みゃ
-vo	みゅ
+vo	みゃ
+vu	みゅ
 vi	みょ
 vn	みぇ
 r{composition-separator}	ら
@@ -71,8 +71,8 @@ rk	り
 rj	る
 r；	れ
 rl	ろ
-rp	りゃ
-ro	りゅ
+ro	りゃ
+ru	りゅ
 ri	りょ
 rn	りぇ
 w{composition-separator}	わ
@@ -83,8 +83,8 @@ wj{composition-separator}	ゔ
 wj{any character}	ゔ{any character}
 w；	うぇ
 wl	を
-wp	ゐ
-wo	ゑ
+wo	ゐ
+wu	ゑ
 wi	うぉ
 a{composition-separator}	が
 a{any character}	が{any character}
@@ -93,8 +93,8 @@ ak	ぎ
 aj	ぐ
 a；	げ
 al	ご
-ap	ぎゃ
-ao	ぎゅ
+ao	ぎゃ
+au	ぎゅ
 ai	ぎょ
 an	ぎぇ
 z{composition-separator}	ざ
@@ -104,8 +104,8 @@ zk	じ
 zj	ず
 z；	ぜ
 zl	ぞ
-zp	じゃ
-zo	じゅ
+zo	じゃ
+zu	じゅ
 zi	じょ
 zn	じぇ
 c{composition-separator}	だ
@@ -115,8 +115,8 @@ ck	ぢ
 cj	づ
 c；	で
 cl	ど
-cp	でぃ
-co	でゅ
+co	でぃ
+cu	でゅ
 ci	どぅ
 cn	ぢぇ
 b{composition-separator}	ば
@@ -126,8 +126,8 @@ bk	び
 bj	ぶ
 b；	べ
 bl	ぼ
-bp	びゃ
-bo	びゅ
+bo	びゃ
+bu	びゅ
 bi	びょ
 bn	びぇ
 t{composition-separator}	ぱ
@@ -137,8 +137,8 @@ tk	ぴ
 tj	ぷ
 t；	ぺ
 tl	ぽ
-tp	ぴゃ
-to	ぴゅ
+to	ぴゃ
+tu	ぴゅ
 ti	ぴょ
 tn	ぴぇ
 x{composition-separator}	ふぁ
@@ -148,8 +148,8 @@ xk	ふぃ
 xj	ふゅ
 x；	ふぇ
 xl	ふぉ
-xp	てぃ
-xo	てゅ
+xo	てぃ
+xu	てゅ
 xi	とぅ
 xn	ふぇ
 h	あ
@@ -157,13 +157,13 @@ k	い
 j	う
 ；	え
 l	お
-p	や
-o	ゆ
+o	や
+u	ゆ
 i	よ
 n	いぇ
-u	っ
+y	っ
 m	ん
-y	ー
+p	ー
 ・	？
 ?	・
 qh	ぁ
@@ -171,8 +171,8 @@ qk	ぃ
 qj	ぅ
 q；	ぇ
 ql	ぉ
-qp	ゃ
-qo	ゅ
+qo	ゃ
+qu	ゅ
 qi	ょ
 q{composition-separator}	ぁ
 q{any character}	ぁ{any character}
@@ -182,6 +182,6 @@ wjk	ゔぃ
 wjj	ゔ
 wj；	ゔぇ
 wjl	ゔぉ
-wjp	ゔゃ
-wjo	ゔゅ
+wjo	ゔゃ
+wju	ゔゅ
 wji	ゔょ
