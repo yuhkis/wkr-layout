@@ -74,7 +74,7 @@
   {
     "id": "single",
     "title": "5. ん・っ・長音",
-    "tip": "M ん・U っ・Y ー。前のかなと独立したキーです。",
+    "tip": "M ん・Y っ・P ー。前のかなと独立したキーです。",
     "stage": "基本",
     "shortcuts": false,
     "targets": [
@@ -92,7 +92,7 @@
   {
     "id": "glides",
     "title": "6. や・よ・ゆ・いぇの列",
-    "tip": "P や・I よ・O ゆ・N いぇ。行キーに続けると拗音になります（E P きゃ、S N しぇ）。",
+    "tip": "O や・I よ・U ゆ・N いぇ。行キーに続けると拗音になります（E O きゃ、S N しぇ）。",
     "stage": "基本",
     "shortcuts": false,
     "targets": [
@@ -120,7 +120,7 @@
   {
     "id": "small",
     "title": "7. 小書きの Q 行",
-    "tip": "Q 単打は ぁ。Q K は ぃ、Q P は ゃ、Q W は ゎ。",
+    "tip": "Q 単打は ぁ。Q K は ぃ、Q O は ゃ、Q W は ゎ。",
     "stage": "基本",
     "shortcuts": false,
     "targets": [
@@ -143,7 +143,7 @@
   {
     "id": "foreign",
     "title": "8. 外来音と ゔ",
-    "tip": "X はふぁ行。X P てぃ・C P でぃ。W J だけが3打鍵の ゔ行へ続きます。",
+    "tip": "X はふぁ行。X O てぃ・C O でぃ。W J だけが3打鍵の ゔ行へ続きます。",
     "stage": "応用",
     "shortcuts": false,
     "targets": [
@@ -201,7 +201,7 @@
   {
     "id": "migration",
     "title": "v1 からの移行（補助）",
-    "tip": "D た行・F な行・A が行・T ぱ行・Q 小書き・I よ・O ゆ・P や・Y 長音。ん は M、っ は U（v1 は ん＝N、っ＝M）、N は いぇ。記号は変換で入力します。初めての方は1から順に進みましょう。",
+    "tip": "D た行・F な行・A が行・T ぱ行・Q 小書き・I よ・U ゆ・O や・P 長音。ん は M、っ は Y（v1 は ん＝N、っ＝M）、N は いぇ。記号は変換で入力します。初めての方は1から順に進みましょう。",
     "stage": "補助",
     "shortcuts": false,
     "targets": [
